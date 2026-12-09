@@ -1,485 +1,422 @@
 {
  "ativos": {
   "ALOS3": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:12",
+   "hora_fonte": "2026-12-09 10:25:41",
    "preco": 27.52,
-   "var_dia": -1.04
-  },
-  "ALZR11": {
-   "atualizado": "2026-12-08T20:50",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:01",
-   "preco": 9.74,
-   "var_dia": -0.51
-  },
-  "BBAS3": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:53",
-   "preco": 16.16,
    "var_dia": 0.0
   },
-  "BBDC4": {
-   "atualizado": "2026-12-08T20:50",
+  "ALZR11": {
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:11",
-   "preco": 14.0,
+   "hora_fonte": "2026-12-09 10:25:30",
+   "preco": 9.72,
+   "var_dia": -0.21
+  },
+  "BBAS3": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:43",
+   "preco": 16.01,
+   "var_dia": -0.93
+  },
+  "BBDC4": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:41",
+   "preco": 13.95,
    "var_dia": -0.36
   },
   "BBSE3": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:46",
-   "preco": 36.04,
-   "var_dia": 0.56
+   "hora_fonte": "2026-12-09 10:25:34",
+   "preco": 36.23,
+   "var_dia": 1.09
   },
   "BMGB4": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:58",
-   "preco": 4.8,
-   "var_dia": 0.63
+   "hora_fonte": "2026-12-09 10:25:47",
+   "preco": 4.76,
+   "var_dia": -0.21
   },
   "BRAP3": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:20",
-   "preco": 15.0,
-   "var_dia": 0.13
+   "hora_fonte": "2026-12-09 10:25:50",
+   "preco": 15.1,
+   "var_dia": 0.67
   },
   "BRCO11": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:21",
-   "preco": 105.35,
-   "var_dia": 0.14
+   "hora_fonte": "2026-12-09 10:25:39",
+   "preco": 105.57,
+   "var_dia": 0.35
   },
   "BTCI11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:52",
-   "preco": 7.78,
-   "var_dia": -1.52
+   "hora_fonte": "2026-12-09 10:25:21",
+   "preco": 7.7,
+   "var_dia": -1.03
   },
   "BTLG11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:55",
-   "preco": 96.8,
-   "var_dia": 0.0
+   "hora_fonte": "2026-12-09 10:25:23",
+   "preco": 96.53,
+   "var_dia": -0.28
   },
   "CMIG4": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:12",
-   "preco": 11.05,
-   "var_dia": 0.0
+   "hora_fonte": "2026-12-09 10:25:51",
+   "preco": 11.06,
+   "var_dia": 0.09
   },
   "CPFE3": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:44",
-   "preco": 42.44,
-   "var_dia": 0.05
+   "hora_fonte": "2026-12-09 10:25:32",
+   "preco": 42.48,
+   "var_dia": 0.14
   },
   "CPLE3": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:59",
-   "preco": 14.89,
-   "var_dia": 0.13
+   "hora_fonte": "2026-12-09 10:25:48",
+   "preco": 14.9,
+   "var_dia": 0.2
   },
   "CPTS11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:53",
-   "preco": 6.87,
+   "hora_fonte": "2026-12-09 10:25:21",
+   "preco": 6.85,
    "var_dia": -0.29
   },
   "CURY3": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:46",
-   "preco": 24.43,
-   "var_dia": 0.78
+   "hora_fonte": "2026-12-09 10:25:33",
+   "preco": 24.26,
+   "var_dia": 0.08
   },
   "CXSE3": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:00",
-   "preco": 18.98,
-   "var_dia": 0.37
+   "hora_fonte": "2026-12-09 10:25:49",
+   "preco": 18.96,
+   "var_dia": 0.26
   },
   "DIVD11": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:44",
-   "preco": 57.43,
-   "var_dia": 0.44
+   "hora_fonte": "2026-12-09 10:25:31",
+   "preco": 57.4,
+   "var_dia": 0.38
   },
   "FGAA11": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:15",
-   "preco": 7.97,
-   "var_dia": 0.63
+   "hora_fonte": "2026-12-09 10:25:54",
+   "preco": 7.99,
+   "var_dia": 0.88
   },
   "GARE11": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:02",
-   "preco": 7.95,
-   "var_dia": -0.5
+   "hora_fonte": "2026-12-09 10:25:30",
+   "preco": 7.96,
+   "var_dia": 0.13
   },
   "GOAU4": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:12",
-   "preco": 11.45,
-   "var_dia": -0.09
+   "hora_fonte": "2026-12-09 10:25:51",
+   "preco": 11.48,
+   "var_dia": 0.17
   },
   "GOLD11": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:56",
-   "preco": 22.25,
-   "var_dia": -0.36
+   "hora_fonte": "2026-12-09 10:25:45",
+   "preco": 22.24,
+   "var_dia": -0.4
   },
   "GRND3": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:07",
-   "preco": 3.57,
-   "var_dia": -0.56
+   "hora_fonte": "2026-12-09 10:25:36",
+   "preco": 3.59,
+   "var_dia": 0.56
   },
   "HGCR11": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:02",
-   "preco": 86.63,
-   "var_dia": 0.0
+   "hora_fonte": "2026-12-09 10:25:28",
+   "preco": 86.41,
+   "var_dia": -0.25
   },
   "HGLG11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:55",
-   "preco": 141.6,
+   "hora_fonte": "2026-12-09 10:25:24",
+   "preco": 141.2,
    "var_dia": -0.28
   },
   "HGRU11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:57",
-   "preco": 113.75,
-   "var_dia": -0.22
+   "hora_fonte": "2026-12-09 10:25:26",
+   "preco": 114.51,
+   "var_dia": 0.67
   },
   "ISAE4": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:22",
-   "preco": 26.11,
-   "var_dia": 0.42
+   "hora_fonte": "2026-12-09 10:25:40",
+   "preco": 26.1,
+   "var_dia": 0.38
   },
   "ITSA4": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:13",
-   "preco": 12.95,
-   "var_dia": -1.22
+   "hora_fonte": "2026-12-09 10:25:42",
+   "preco": 12.93,
+   "var_dia": -0.15
   },
   "ITUB3": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:47",
-   "preco": 43.4,
-   "var_dia": -0.05
+   "hora_fonte": "2026-12-09 10:25:34",
+   "preco": 43.19,
+   "var_dia": -0.53
   },
   "ITUB4": {
-   "atualizado": "2026-12-09T10:17",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:48",
-   "preco": 39.13,
-   "var_dia": -0.03
+   "hora_fonte": "2026-12-09 10:25:35",
+   "preco": 39.04,
+   "var_dia": -0.26
   },
   "IVVB11": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:55",
-   "preco": 465.81,
-   "var_dia": -0.55
+   "hora_fonte": "2026-12-09 10:25:44",
+   "preco": 466.24,
+   "var_dia": -0.46
   },
   "JSRE11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:58",
-   "preco": 58.65,
-   "var_dia": 0.09
+   "hora_fonte": "2026-12-09 10:25:27",
+   "preco": 58.97,
+   "var_dia": 0.55
   },
   "KLBN3": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:11",
-   "preco": 3.08,
-   "var_dia": -0.32
+   "hora_fonte": "2026-12-09 10:25:50",
+   "preco": 3.1,
+   "var_dia": 0.32
   },
   "KNCR11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:53",
-   "preco": 101.94,
-   "var_dia": -0.49
-  },
-  "KNHF11": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:20",
-   "preco": 84.05,
-   "var_dia": -0.77
-  },
-  "KNRI11": {
-   "atualizado": "2026-12-09T10:16",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:16:44",
-   "preco": 149.17,
-   "var_dia": 0.59
-  },
-  "MCCI11": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:19",
-   "preco": 89.43,
-   "var_dia": -0.01
-  },
-  "MCRE11": {
-   "atualizado": "2026-12-09T10:19",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:18",
-   "preco": 6.63,
-   "var_dia": 0.61
-  },
-  "MXRF11": {
-   "atualizado": "2026-12-08T20:49",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:54",
-   "preco": 8.73,
-   "var_dia": -0.23
-  },
-  "OIAG11": {
-   "atualizado": "2026-12-09T10:19",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:18",
-   "preco": 6.9,
+   "hora_fonte": "2026-12-09 10:25:22",
+   "preco": 102.09,
    "var_dia": 0.15
   },
-  "PETR4": {
-   "atualizado": "2026-12-09T10:18",
+  "KNHF11": {
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:54",
-   "preco": 40.66,
-   "var_dia": 0.17
+   "hora_fonte": "2026-12-09 10:25:38",
+   "preco": 84.3,
+   "var_dia": -0.47
+  },
+  "KNRI11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:27",
+   "preco": 148.86,
+   "var_dia": 0.38
+  },
+  "MCCI11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:37",
+   "preco": 89.31,
+   "var_dia": -0.15
+  },
+  "MCRE11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:57",
+   "preco": 6.61,
+   "var_dia": 0.3
+  },
+  "MXRF11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:23",
+   "preco": 8.72,
+   "var_dia": -0.11
+  },
+  "OIAG11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:56",
+   "preco": 6.91,
+   "var_dia": 0.29
+  },
+  "PETR4": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:43",
+   "preco": 40.67,
+   "var_dia": 0.2
   },
   "PMLL11": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:21",
-   "preco": 96.65,
-   "var_dia": 0.0
+   "hora_fonte": "2026-12-09 10:25:39",
+   "preco": 96.31,
+   "var_dia": -0.35
   },
   "POMO4": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:08",
-   "preco": 3.21,
-   "var_dia": 1.58
+   "hora_fonte": "2026-12-09 10:25:37",
+   "preco": 3.23,
+   "var_dia": 0.62
   },
   "RBIC11": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:13",
+   "hora_fonte": "2026-12-09 10:25:52",
    "preco": 73.6,
    "var_dia": -1.04
   },
   "RECV3": {
-   "atualizado": "2026-12-08T20:50",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:07",
-   "preco": 9.94,
-   "var_dia": 0.3
-  },
-  "RURA11": {
-   "atualizado": "2026-12-09T10:19",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:19",
-   "preco": 7.31,
-   "var_dia": 0.27
-  },
-  "RZAK11": {
-   "atualizado": "2026-12-09T10:19",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:14",
-   "preco": 67.27,
-   "var_dia": 0.15
-  },
-  "SAPR4": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:57",
-   "preco": 6.55,
-   "var_dia": 0.0
-  },
-  "SBSP3": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:57",
-   "preco": 28.19,
+   "hora_fonte": "2026-12-09 10:25:36",
+   "preco": 9.99,
    "var_dia": 0.5
   },
-  "TAEE11": {
-   "atualizado": "2026-12-09T10:17",
+  "RURA11": {
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:17:45",
-   "preco": 38.77,
-   "var_dia": 0.44
-  },
-  "TGAR11": {
-   "atualizado": "2026-12-08T20:50",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:00",
-   "preco": 29.88,
-   "var_dia": 0.13
-  },
-  "TRXF11": {
-   "atualizado": "2026-12-08T20:50",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:50:01",
-   "preco": 51.05,
-   "var_dia": -2.03
-  },
-  "VALE3": {
-   "atualizado": "2026-12-09T10:18",
-   "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:55",
-   "preco": 58.68,
+   "hora_fonte": "2026-12-09 10:25:57",
+   "preco": 7.3,
    "var_dia": 0.14
   },
-  "VGIA11": {
-   "atualizado": "2026-12-09T10:19",
+  "RZAK11": {
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:15",
-   "preco": 8.29,
-   "var_dia": -0.12
+   "hora_fonte": "2026-12-09 10:25:53",
+   "preco": 67.48,
+   "var_dia": 0.46
+  },
+  "SAPR4": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:46",
+   "preco": 6.52,
+   "var_dia": -0.46
+  },
+  "SBSP3": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:46",
+   "preco": 28.2,
+   "var_dia": 0.53
+  },
+  "TAEE11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:32",
+   "preco": 38.61,
+   "var_dia": 0.03
+  },
+  "TGAR11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:28",
+   "preco": 29.98,
+   "var_dia": 0.33
+  },
+  "TRXF11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:29",
+   "preco": 51.25,
+   "var_dia": 0.39
+  },
+  "VALE3": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:44",
+   "preco": 58.7,
+   "var_dia": 0.17
+  },
+  "VGIA11": {
+   "atualizado": "2026-12-09T10:25",
+   "fonte": "B3",
+   "hora_fonte": "2026-12-09 10:25:53",
+   "preco": 8.31,
+   "var_dia": 0.12
   },
   "VGIP11": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:17",
-   "preco": 62.47,
-   "var_dia": -0.76
+   "hora_fonte": "2026-12-09 10:25:55",
+   "preco": 62.42,
+   "var_dia": -0.84
   },
   "VGIR11": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:16",
-   "preco": 8.5,
-   "var_dia": 0.35
+   "hora_fonte": "2026-12-09 10:25:55",
+   "preco": 8.49,
+   "var_dia": 0.24
   },
   "VISC11": {
-   "atualizado": "2026-12-09T10:16",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:16:34",
-   "preco": 100.0,
-   "var_dia": 0.49
+   "hora_fonte": "2026-12-09 10:25:25",
+   "preco": 99.4,
+   "var_dia": -0.11
   },
   "WEGE3": {
-   "atualizado": "2026-12-09T10:18",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:18:59",
-   "preco": 49.32,
-   "var_dia": 0.18
+   "hora_fonte": "2026-12-09 10:25:48",
+   "preco": 49.37,
+   "var_dia": 0.28
   },
   "XPCA11": {
-   "atualizado": "2026-12-09T10:19",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-09 10:19:16",
+   "hora_fonte": "2026-12-09 10:25:54",
    "preco": 6.52,
    "var_dia": 0.31
   },
   "XPML11": {
-   "atualizado": "2026-12-08T20:49",
+   "atualizado": "2026-12-09T10:25",
    "fonte": "B3",
-   "hora_fonte": "2026-12-08 20:49:56",
-   "preco": 89.35,
-   "var_dia": 0.39
+   "hora_fonte": "2026-12-09 10:25:25",
+   "preco": 89.01,
+   "var_dia": -0.38
   }
  },
- "atualizado": "2026-12-09T10:19",
+ "atualizado": "2026-12-09T10:25",
  "avisados": [],
- "falha_desde": {
-  "ALOS3": "2026-12-09T10:15",
-  "ALZR11": "2026-12-09T10:15",
-  "BBDC4": "2026-12-09T10:15",
-  "BRAP3": "2026-12-09T10:15",
-  "BTCI11": "2026-12-09T10:15",
-  "BTLG11": "2026-12-09T10:15",
-  "CPTS11": "2026-12-09T10:15",
-  "GARE11": "2026-12-09T10:15",
-  "GRND3": "2026-12-09T10:15",
-  "HGLG11": "2026-12-09T10:15",
-  "HGRU11": "2026-12-09T10:15",
-  "ITSA4": "2026-12-09T10:15",
-  "JSRE11": "2026-12-09T10:15",
-  "KNCR11": "2026-12-09T10:15",
-  "MXRF11": "2026-12-09T10:15",
-  "POMO4": "2026-12-09T10:15",
-  "RECV3": "2026-12-09T10:15",
-  "TGAR11": "2026-12-09T10:15",
-  "TRXF11": "2026-12-09T10:15",
-  "XPML11": "2026-12-09T10:15"
- },
- "falhas": [
-  "BTCI11",
-  "CPTS11",
-  "KNCR11",
-  "MXRF11",
-  "BTLG11",
-  "HGLG11",
-  "XPML11",
-  "HGRU11",
-  "JSRE11",
-  "TGAR11",
-  "TRXF11",
-  "ALZR11",
-  "GARE11",
-  "GRND3",
-  "RECV3",
-  "POMO4",
-  "BBDC4",
-  "ALOS3",
-  "ITSA4",
-  "BRAP3"
- ],
- "motivos": {
-  "ALOS3": "da_brapi: sem preco",
-  "ALZR11": "da_brapi: sem preco",
-  "BBDC4": "da_brapi: sem preco",
-  "BRAP3": "da_brapi: sem preco",
-  "BTCI11": "da_brapi: sem preco",
-  "BTLG11": "da_brapi: sem preco",
-  "CPTS11": "da_brapi: sem preco",
-  "GARE11": "da_brapi: sem preco",
-  "GRND3": "da_brapi: sem preco",
-  "HGLG11": "da_brapi: sem preco",
-  "HGRU11": "da_brapi: sem preco",
-  "ITSA4": "da_brapi: sem preco",
-  "JSRE11": "da_brapi: sem preco",
-  "KNCR11": "da_brapi: sem preco",
-  "MXRF11": "da_brapi: sem preco",
-  "POMO4": "da_brapi: sem preco",
-  "RECV3": "da_brapi: sem preco",
-  "TGAR11": "da_brapi: sem preco",
-  "TRXF11": "da_brapi: sem preco",
-  "XPML11": "da_brapi: sem preco"
- }
+ "falha_desde": {},
+ "falhas": [],
+ "motivos": {}
 }
